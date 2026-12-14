@@ -1,0 +1,8 @@
+Third-party components (fetched at runtime, not redistributed in this repo):
+
+- @huggingface/transformers (Transformers.js) - Apache-2.0
+  Loaded from the jsDelivr CDN only when the user clicks "AI background removal".
+- ORMBG (Open Remove Background Model) by Maximilian Schirrmacher - Apache-2.0
+  ONNX weights: onnx-community/ormbg-ONNX on Hugging Face, downloaded by the
+  visitor's browser on first AI use and cached locally. Model card declares
+  license: apache-2.0 (checked 2026-12-14).
